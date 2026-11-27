@@ -479,7 +479,7 @@ def render_dashboard():
     with col4:
         st.metric("Out of Stock", out_of_stock)
     with col5:
-        st.metric("Inventory Value", f"₹{inventory_value:,.2f}")
+        st.metric("Inventory Value", f"₹{inventory_value:,.0f}")
 
     st.subheader("Sales Overview")
     sales_df = get_sales_overview()
@@ -1851,7 +1851,7 @@ with st.sidebar:
             <div style="display:flex; align-items:center; gap:12px;">
                 <div style="background:#8c532b; color:white; width:40px; height:40px; border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:1.3rem; font-weight:700; box-shadow:0 3px 8px rgba(140,83,43,0.3);">📦</div>
                 <div>
-                    <div style="font-weight:800; font-size:1.2rem; color:#2c1810; line-height:1.15;">SmartInventory</div>
+                    <div style="font-weight:800; font-size:1.2rem; color:#2c1810; line-height:1.15;">RayyyInventory</div>
                     <div style="font-size:0.8rem; color:#7c5339; font-weight:600;">AI Management System</div>
                 </div>
             </div>
